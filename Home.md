@@ -1,3 +1,3 @@
-Welcome to the CarRental applicaton wiki!
+## What is Car Rental project?
 
-In this section I want to introduce my car rental application for users who wants to learn how to make MVC based web application.
+This project is a car rental application which it can provide a management system interface for car rental firms. Only authorized users (Admin, Manager, Employee etc) can acces this interface to make changes. User home page, which contains car search for specified parameters, will be added later
